@@ -1,0 +1,402 @@
+[
+  {
+    "id": "1",
+    "name": "Scandinavian Wooden Chair",
+    "description": "Minimalist wooden chair made of oak with ergonomic design, perfect for dining or workspace.",
+    "price": 129.99,
+    "image": "https://picsum.photos/640/480?random=chair1",
+    "category": "Furniture"
+  },
+  {
+    "id": "2",
+    "name": "Modern Floor Lamp",
+    "description": "Elegant standing lamp with LED light and adjustable brightness for cozy evenings.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=lamp1",
+    "category": "Lighting"
+  },
+  {
+    "id": "3",
+    "name": "Stainless Steel Cookware Set",
+    "description": "Premium 10-piece set of stainless steel pots and pans with heat-resistant handles.",
+    "price": 199.00,
+    "image": "https://picsum.photos/640/480?random=cookware1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "4",
+    "name": "Bohemian Wall Tapestry",
+    "description": "Handmade cotton wall hanging with geometric patterns, ideal for bedroom or living room decor.",
+    "price": 59.99,
+    "image": "https://picsum.photos/640/480?random=tapestry1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "5",
+    "name": "Luxury Cotton Bed Sheets",
+    "description": "Soft and breathable 100% cotton bed sheets with a thread count of 400 for ultimate comfort.",
+    "price": 79.99,
+    "image": "https://picsum.photos/640/480?random=bedding1",
+    "category": "Bedding"
+  },
+  {
+    "id": "6",
+    "name": "Industrial Coffee Table",
+    "description": "Rustic coffee table with a metal frame and reclaimed wood top for a modern loft look.",
+    "price": 249.99,
+    "image": "https://picsum.photos/640/480?random=table1",
+    "category": "Furniture"
+  },
+  {
+    "id": "7",
+    "name": "Velvet Sofa",
+    "description": "Elegant three-seater sofa upholstered in soft velvet with deep cushioning.",
+    "price": 799.99,
+    "image": "https://picsum.photos/640/480?random=sofa1",
+    "category": "Furniture"
+  },
+  {
+    "id": "8",
+    "name": "Bookshelf with Glass Doors",
+    "description": "Tall wooden bookshelf with glass doors and adjustable shelves.",
+    "price": 349.99,
+    "image": "https://picsum.photos/640/480?random=bookshelf1",
+    "category": "Furniture"
+  },
+  {
+    "id": "9",
+    "name": "Ergonomic Office Chair",
+    "description": "Mesh office chair with lumbar support and adjustable armrests.",
+    "price": 179.99,
+    "image": "https://picsum.photos/640/480?random=officechair1",
+    "category": "Furniture"
+  },
+  {
+    "id": "10",
+    "name": "Dining Table Set",
+    "description": "Solid wood dining table with 4 matching chairs, perfect for family dinners.",
+    "price": 599.99,
+    "image": "https://picsum.photos/640/480?random=dining1",
+    "category": "Furniture"
+  },
+  {
+    "id": "11",
+    "name": "Crystal Chandelier",
+    "description": "Luxurious chandelier with sparkling crystals and gold finish, perfect for dining rooms.",
+    "price": 499.99,
+    "image": "https://picsum.photos/640/480?random=lamp2",
+    "category": "Lighting"
+  },
+  {
+    "id": "12",
+    "name": "Desk Lamp with USB Port",
+    "description": "Compact LED desk lamp with built-in USB charging port for phones.",
+    "price": 39.99,
+    "image": "https://picsum.photos/640/480?random=lamp3",
+    "category": "Lighting"
+  },
+  {
+    "id": "13",
+    "name": "Outdoor Solar Lights (Set of 4)",
+    "description": "Eco-friendly garden lights powered by solar energy, weather-resistant.",
+    "price": 59.99,
+    "image": "https://picsum.photos/640/480?random=lamp4",
+    "category": "Lighting"
+  },
+  {
+    "id": "14",
+    "name": "Bedside Touch Lamp",
+    "description": "Dimmable bedside lamp with touch controls and warm LED lighting.",
+    "price": 29.99,
+    "image": "https://picsum.photos/640/480?random=lamp5",
+    "category": "Lighting"
+  },
+  {
+    "id": "15",
+    "name": "Minimalist Pendant Light",
+    "description": "Sleek pendant light with matte black finish, ideal for kitchens or dining rooms.",
+    "price": 119.99,
+    "image": "https://picsum.photos/640/480?random=lamp6",
+    "category": "Lighting"
+  },
+  {
+    "id": "16",
+    "name": "Non-Stick Frying Pan",
+    "description": "Durable non-stick frying pan with ceramic coating and wooden handle.",
+    "price": 39.99,
+    "image": "https://picsum.photos/640/480?random=pan1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "17",
+    "name": "Chef’s Knife Set",
+    "description": "Professional 6-piece knife set with stainless steel blades and wooden block.",
+    "price": 129.99,
+    "image": "https://picsum.photos/640/480?random=knife1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "18",
+    "name": "Electric Kettle",
+    "description": "1.7L fast-boil electric kettle with auto shut-off and LED indicator.",
+    "price": 49.99,
+    "image": "https://picsum.photos/640/480?random=kettle1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "19",
+    "name": "Blender with Glass Jar",
+    "description": "700W blender with multiple speed settings and durable glass container.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=blender1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "20",
+    "name": "Cast Iron Dutch Oven",
+    "description": "Heavy-duty enameled cast iron dutch oven, perfect for slow cooking.",
+    "price": 159.99,
+    "image": "https://picsum.photos/640/480?random=oven1",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "21",
+    "name": "Framed Abstract Art",
+    "description": "Large abstract painting print with wooden frame, ready to hang.",
+    "price": 129.99,
+    "image": "https://picsum.photos/640/480?random=art1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "22",
+    "name": "Decorative Vase Set",
+    "description": "Set of 3 ceramic vases in neutral colors, perfect for modern interiors.",
+    "price": 69.99,
+    "image": "https://picsum.photos/640/480?random=vase1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "23",
+    "name": "Wall Clock",
+    "description": "Oversized wall clock with silent quartz movement and rustic design.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=clock1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "24",
+    "name": "Area Rug",
+    "description": "Soft shag rug in neutral tones, ideal for living room or bedroom.",
+    "price": 199.99,
+    "image": "https://picsum.photos/640/480?random=rug1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "25",
+    "name": "Scented Candle Set",
+    "description": "Set of 4 soy candles with lavender, vanilla, and citrus scents.",
+    "price": 39.99,
+    "image": "https://picsum.photos/640/480?random=candle1",
+    "category": "Home Decor"
+  },
+  {
+    "id": "26",
+    "name": "Down Comforter",
+    "description": "Lightweight goose down comforter with breathable cotton cover.",
+    "price": 249.99,
+    "image": "https://picsum.photos/640/480?random=comforter1",
+    "category": "Bedding"
+  },
+  {
+    "id": "27",
+    "name": "Memory Foam Pillow",
+    "description": "Orthopedic memory foam pillow for neck support and restful sleep.",
+    "price": 59.99,
+    "image": "https://picsum.photos/640/480?random=pillow1",
+    "category": "Bedding"
+  },
+  {
+    "id": "28",
+    "name": "Weighted Blanket",
+    "description": "Therapeutic weighted blanket with breathable cover, 7kg weight.",
+    "price": 139.99,
+    "image": "https://picsum.photos/640/480?random=blanket1",
+    "category": "Bedding"
+  },
+  {
+    "id": "29",
+    "name": "Silk Pillowcases (Set of 2)",
+    "description": "Luxurious silk pillowcases that are gentle on skin and hair.",
+    "price": 79.99,
+    "image": "https://picsum.photos/640/480?random=pillow2",
+    "category": "Bedding"
+  },
+  {
+    "id": "30",
+    "name": "Flannel Duvet Cover",
+    "description": "Warm and cozy flannel duvet cover with button closure.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=duvet1",
+    "category": "Bedding"
+  },
+  {
+    "id": "31",
+    "name": "Velvet Armchair",
+    "description": "Luxurious velvet armchair with wooden legs and soft cushioning.",
+    "price": 249.99,
+    "image": "https://picsum.photos/640/480?random=furniture11",
+    "category": "Furniture"
+  },
+  {
+    "id": "32",
+    "name": "Minimalist Coffee Table",
+    "description": "Low-profile coffee table with tempered glass top and metal frame.",
+    "price": 179.99,
+    "image": "https://picsum.photos/640/480?random=furniture12",
+    "category": "Furniture"
+  },
+  {
+    "id": "33",
+    "name": "Rustic Bookshelf",
+    "description": "Tall wooden bookshelf with 5 spacious tiers for books and decor.",
+    "price": 199.99,
+    "image": "https://picsum.photos/640/480?random=furniture13",
+    "category": "Furniture"
+  },
+  {
+    "id": "34",
+    "name": "Leather Ottoman",
+    "description": "Compact leather ottoman with storage space inside.",
+    "price": 129.99,
+    "image": "https://picsum.photos/640/480?random=furniture14",
+    "category": "Furniture"
+  },
+  {
+    "id": "35",
+    "name": "Tripod Floor Lamp",
+    "description": "Modern floor lamp with a tripod wooden base and linen shade.",
+    "price": 139.99,
+    "image": "https://picsum.photos/640/480?random=lighting11",
+    "category": "Lighting"
+  },
+  {
+    "id": "36",
+    "name": "Glass Pendant Light",
+    "description": "Clear glass pendant light ideal for kitchen or dining areas.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=lighting12",
+    "category": "Lighting"
+  },
+  {
+    "id": "37",
+    "name": "Industrial Desk Lamp",
+    "description": "Adjustable metal desk lamp with industrial-style finish.",
+    "price": 59.99,
+    "image": "https://picsum.photos/640/480?random=lighting13",
+    "category": "Lighting"
+  },
+  {
+    "id": "38",
+    "name": "Smart LED Bulb Set",
+    "description": "Set of 4 smart LED bulbs with adjustable brightness and color.",
+    "price": 49.99,
+    "image": "https://picsum.photos/640/480?random=lighting14",
+    "category": "Lighting"
+  },
+  {
+    "id": "39",
+    "name": "Ceramic Dinnerware Set",
+    "description": "16-piece ceramic dinnerware set in matte finish.",
+    "price": 119.99,
+    "image": "https://picsum.photos/640/480?random=kitchenware11",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "40",
+    "name": "Chef’s Knife",
+    "description": "High-carbon stainless steel chef’s knife with ergonomic handle.",
+    "price": 39.99,
+    "image": "https://picsum.photos/640/480?random=kitchenware12",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "41",
+    "name": "Bamboo Cutting Board",
+    "description": "Durable bamboo cutting board with juice groove.",
+    "price": 24.99,
+    "image": "https://picsum.photos/640/480?random=kitchenware13",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "42",
+    "name": "Nonstick Frying Pan",
+    "description": "10-inch nonstick frying pan with heat-resistant handle.",
+    "price": 34.99,
+    "image": "https://picsum.photos/640/480?random=kitchenware14",
+    "category": "Kitchenware"
+  },
+  {
+    "id": "43",
+    "name": "Macrame Wall Hanging",
+    "description": "Handmade macrame wall hanging for boho-style interiors.",
+    "price": 49.99,
+    "image": "https://picsum.photos/640/480?random=homedecor11",
+    "category": "Home Decor"
+  },
+  {
+    "id": "44",
+    "name": "Framed Abstract Print",
+    "description": "Large framed abstract artwork in neutral tones.",
+    "price": 89.99,
+    "image": "https://picsum.photos/640/480?random=homedecor12",
+    "category": "Home Decor"
+  },
+  {
+    "id": "45",
+    "name": "Decorative Vase Set",
+    "description": "Set of 3 ceramic vases in assorted sizes and colors.",
+    "price": 59.99,
+    "image": "https://picsum.photos/640/480?random=homedecor13",
+    "category": "Home Decor"
+  },
+  {
+    "id": "46",
+    "name": "Woven Storage Basket",
+    "description": "Eco-friendly woven basket for storage and decor.",
+    "price": 29.99,
+    "image": "https://picsum.photos/640/480?random=homedecor14",
+    "category": "Home Decor"
+  },
+  {
+    "id": "47",
+    "name": "Cotton Bedspread",
+    "description": "Lightweight cotton bedspread with textured pattern.",
+    "price": 99.99,
+    "image": "https://picsum.photos/640/480?random=bedding11",
+    "category": "Bedding"
+  },
+  {
+    "id": "48",
+    "name": "Weighted Blanket",
+    "description": "12 lb weighted blanket for better sleep and relaxation.",
+    "price": 159.99,
+    "image": "https://picsum.photos/640/480?random=bedding12",
+    "category": "Bedding"
+  },
+  {
+    "id": "49",
+    "name": "Silk Pillowcase Set",
+    "description": "Set of 2 silk pillowcases for smooth and cool sleeping surface.",
+    "price": 69.99,
+    "image": "https://picsum.photos/640/480?random=bedding13",
+    "category": "Bedding"
+  },
+  {
+    "id": "50",
+    "name": "Quilted Mattress Topper",
+    "description": "Plush quilted mattress topper for extra comfort.",
+    "price": 119.99,
+    "image": "https://picsum.photos/640/480?random=bedding14",
+    "category": "Bedding"
+  }
+]
